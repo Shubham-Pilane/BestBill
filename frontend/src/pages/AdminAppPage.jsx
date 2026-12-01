@@ -29,6 +29,7 @@ import { toast } from 'react-hot-toast';
 import AnimatedSection from '../animations/AnimatedSection';
 import { useTheme } from '../hooks/useTheme';
 import ThemeToggle from '../components/ThemeToggle';
+import WhatsAppFloatingButton from '../components/WhatsAppFloatingButton';
 
 const AdminAppPage = () => {
   const { isLight, toggleTheme } = useTheme();
@@ -524,6 +525,9 @@ const AdminAppPage = () => {
           </div>
         </div>
       )}
+
+      {/* Floating WhatsApp Widget */}
+      <WhatsAppFloatingButton />
 
     </div>
   );

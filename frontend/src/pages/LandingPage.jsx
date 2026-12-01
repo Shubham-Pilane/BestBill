@@ -51,6 +51,7 @@ import AnimatedSection from '../animations/AnimatedSection';
 import api from '../services/api';
 import { useTheme } from '../hooks/useTheme';
 import ThemeToggle from '../components/ThemeToggle';
+import WhatsAppFloatingButton from '../components/WhatsAppFloatingButton';
 
 gsap.registerPlugin(ScrollTrigger);
 
@@ -1678,6 +1679,9 @@ const LandingPage = () => {
           </div>
         </div>
       )}
+
+      {/* Floating WhatsApp Widget */}
+      <WhatsAppFloatingButton />
 
     </div>
   );
