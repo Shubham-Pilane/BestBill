@@ -1507,6 +1507,10 @@ const LandingPage = () => {
         <p style={{ color: 'var(--bb-text-dim)', fontSize: '12px', fontWeight: 600, marginBottom: '8px' }}>
           CIN: U62090PN2026PTC262563 • Registered Office: Flat No. 201, B Wing, Karha Vastu, Near Swagat Hotel, Saswad, Purandar, Pune - 412301, Maharashtra
         </p>
+        <div style={{ display: 'flex', justifyContent: 'center', gap: '20px', flexWrap: 'wrap', marginBottom: '10px', fontSize: '12px', fontWeight: 700 }}>
+          <Link to="/privacy-policy" style={{ color: 'var(--bb-sky-text)', textDecoration: 'none' }}>Privacy Policy</Link>
+          <Link to="/delete-account" style={{ color: 'var(--bb-sky-text)', textDecoration: 'none' }}>Account &amp; Data Deletion</Link>
+        </div>
         <p style={{ color: 'var(--bb-text-footer)', fontSize: '12px', fontWeight: 600, margin: 0 }}>
           © {new Date().getFullYear()} BestBill Solutions Private Limited. All rights reserved.
         </p>
